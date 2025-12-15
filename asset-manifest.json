@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/Wishcart-Website/static/css/main.c0f6b9b6.css",
-    "main.js": "/Wishcart-Website/static/js/main.af596d8a.js",
+    "main.js": "/Wishcart-Website/static/js/main.f849d58a.js",
     "static/media/dellinspiron.jpg": "/Wishcart-Website/static/media/dellinspiron.c5fcd52d71cabc71ea34.jpg",
     "static/media/GoogleNestHub.jpg": "/Wishcart-Website/static/media/GoogleNestHub.1f410af74357710a2795.jpg",
     "static/media/googlepixel8.jpg": "/Wishcart-Website/static/media/googlepixel8.64080750d94ff20020ef.jpg",
@@ -43,10 +43,10 @@
     "static/media/WebcamHD.avif": "/Wishcart-Website/static/media/WebcamHD.b1b2fa8ffcddc6c0920a.avif",
     "index.html": "/Wishcart-Website/index.html",
     "main.c0f6b9b6.css.map": "/Wishcart-Website/static/css/main.c0f6b9b6.css.map",
-    "main.af596d8a.js.map": "/Wishcart-Website/static/js/main.af596d8a.js.map"
+    "main.f849d58a.js.map": "/Wishcart-Website/static/js/main.f849d58a.js.map"
   },
   "entrypoints": [
     "static/css/main.c0f6b9b6.css",
-    "static/js/main.af596d8a.js"
+    "static/js/main.f849d58a.js"
   ]
 }
